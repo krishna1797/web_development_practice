@@ -1,0 +1,96 @@
+
+/* Remove default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: white;
+    border-bottom: 2px solid #2c2a2a;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+/* Logo */
+.logo h2 {
+    color: #172033;
+    font-size: 24px;
+}
+
+/* Navigation Links */
+
+.nav-links {
+    display: flex;
+    /* background-color: yellow; */
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #172033;
+    font-size: 16px;
+    text-decoration: none;
+}
+.hero{
+    text-align: center;
+    align-items: center;
+    padding: 100px 20px;
+}
+.umm{
+    padding: 5px;
+    background-color: blue;
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.hero h1 {
+    margin-bottom: 10px;
+}
+
+.hero p {
+    margin-bottom: 10px;
+}
+.features {
+    margin-top:30px;
+    border-top: 2px solid #2c2a2a;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding: 50px;
+}
+.htmll{
+    width: 300px;
+    height: 300px;
+    background-color: #f16529;
+    color: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+}
+.css{
+    width: 300px;
+    height: 300px;
+    background-color: cyan;
+    color: black;
+    border-radius: 20px;
+    padding: 20px;
+}
+.aajtak{
+    width: 300px;
+    height: 300px;
+    background-color: yellow;
+    color: red;
+    border-radius: 20px;
+    padding: 20px;
+    /* 1st for horizontal shadow, 2nd for vertical shadow, 3rd for blur radius, 4th for spread radius, and the last one is for color of shadow */
+    box-shadow: 100px 10px 0  5px rgba(0, 0, 0, 1);
+}

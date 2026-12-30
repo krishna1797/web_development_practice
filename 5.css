@@ -1,0 +1,92 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    background-color: transparent;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(2px);
+    /* to make things at centre */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 50px 30px;
+    border: 1px solid #c7c7c7;
+    border-radius: 30px;
+}
+.container h1{
+    color: white;
+}
+.u{margin-bottom: 10px;
+    border-radius: 20px;
+    padding: 5px;
+    background-color: transparent;
+    width: 280px;
+    color: white;
+    height: 35px;
+}
+.p{margin-bottom: 10px;
+    border-radius: 20px;
+    background-color: transparent;
+    color: white;
+    padding: 5px;
+    width: 280px;
+    height: 35px;
+}
+.umm{margin-bottom: 10px;
+    border-radius: 30px;
+    padding: 10px;
+    background-color: white;
+    color: black(255, 255, 255);
+    font-size: 16px;
+    cursor: pointer;
+    width: 280px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* align-items: center;
+    justify-items: center;
+    justify-content: center;
+    text-align: center; */
+}
+
+/* .us{
+    display: flex;
+    font-size: 16px;
+    width: 250px;
+    margin-bottom: 10px;
+font-size: 10px;
+}
+.remember {
+    margin-left: 60px;
+} */
+ .us {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 280px;
+    margin-bottom: 14px;
+    font-size: 13px;
+    color: white;
+}
+
+.us span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+body {
+    background-image: url("./city.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+}
+.u::placeholder,
+.p::placeholder {
+    color: white;
+}
